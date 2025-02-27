@@ -1,0 +1,5 @@
+# This script uses only standard Python libraries and does not require external packages.
+# A requirements file is included for completeness and future expansion.
+# For example, one might add 'colorama' for colored logging.
+
+# colorama==0.4.6
